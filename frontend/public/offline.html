@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline — ENERGY INFINITY PWA</title>
+    <style>
+      body { font-family: Inter, system-ui, sans-serif; background: #fff; color: #0f172a; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 24px; text-align: center; }
+      .card { max-width: 400px; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; box-shadow: 0 8px 24px rgba(2,132,199,0.08); }
+      h1 { font-size: 20px; margin: 12px 0 8px; }
+      p { font-size: 14px; color: #64748b; line-height: 1.5; }
+      button { margin-top: 16px; background: #0284c7; color: #fff; border: none; border-radius: 10px; padding: 10px 20px; font-weight: 600; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>You are currently offline</h1>
+      <p>ENERGY INFINITY PWA needs a connection to process OCR bills, CAD drawings, and generate PDF engineering reports.</p>
+      <button onclick="location.reload()">Try Again</button>
+    </div>
+  </body>
+</html>

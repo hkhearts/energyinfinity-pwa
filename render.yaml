@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: energyinfinity-pwa-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: ALLOWED_ORIGINS
+        value: https://energyinfinity-pwa.vercel.app
+      - key: OCR_PROVIDER
+        value: auto
+      - key: GOOGLE_CLOUD_VISION_API_KEY
+        sync: false

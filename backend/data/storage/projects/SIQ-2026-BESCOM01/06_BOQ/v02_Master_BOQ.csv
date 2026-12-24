@@ -1,0 +1,27 @@
+Item Code,Category,Description,Specification,Unit,Quantity,Unit Rate (INR),Total (INR),GST %,GST (INR),Source Agent,Remarks
+1.1,Solar Modules,PV Solar Modules,"550 Wp, 2.28m × 1.13m, Eff 22.5% (5.50 kWp DC)",Nos,10.0,15950.0,159500.0,8.9,14195.5,AGENT-06 / AGENT-07,Confirm ALMM/DCR listing before subsidy application.
+2.1,Inverter & Storage,On-Grid Solar Inverter,"5.0 kW AC, 1-Phase 230V, 2 MPPT, max DC 600V",Set,1.0,61500.0,61500.0,8.9,5473.5,AGENT-06 / AGENT-07,Confirm BIS certification & brand datasheet.
+3.1,Mounting Structure,Module Mounting Rails,Anodized Aluminum / HDG C-Channel (Flat-Roof Elevated Tilted Structure (HDG / Anodized Al)),m,46.4,210.0,9744.0,8.9,867.22,AGENT-06 / AGENT-07,Member section subject to PE wind review.
+3.2,Mounting Structure,Vertical Support Legs & Bracing,HDG Support Columns suited for 13.0° tilt,Nos,28.0,650.0,18200.0,8.9,1619.8,AGENT-06 / AGENT-07,Confirm roof clearance & parapet shading.
+3.3,Mounting Structure,Mid Clamps (SS304 + EPDM),Inter-module aluminum clamp assembly,Nos,6.0,55.0,330.0,8.9,29.37,AGENT-06 / AGENT-07,
+3.4,Mounting Structure,End Clamps (SS304 + EPDM),Row-end module clamp assembly,Nos,28.0,65.0,1820.0,8.9,161.98,AGENT-06 / AGENT-07,
+3.5,Mounting Structure,Chemical / Expansion Roof Anchors,M10/M12 SS304 anchor fasteners / ballast hardware,Nos,112.0,95.0,10640.0,8.9,946.96,AGENT-06 / AGENT-07,Confirm slab thickness & waterproofing before drilling.
+4.1,DC Electrical,Solar DC Cable (Red / Black),"4 sq.mm UV-Resistant TUV Copper (PV1-F), ΔV=1.74%",m,102.4,95.0,9728.0,8.9,865.79,AGENT-06 / AGENT-07,Includes 12% slack allowance.
+4.2,DC Electrical,IP68 MC4 Connectors & Y-Branches,1500V DC rated compatible solar connector pairs,Pairs,14.0,240.0,3360.0,8.9,299.04,AGENT-06 / AGENT-07,
+4.3,DC Electrical,DC Distribution Box (DCDB),"IP65 Polycarbonate DCDB (2 in / 2 out), Type-2 DC SPD, 20A gPV Fuses & Isolator",Nos,1.0,5500.0,5500.0,8.9,489.5,AGENT-06 / AGENT-07,
+5.1,AC Electrical,AC Power Cable (Inverter to DB),"6 sq.mm FR/Armored Copper (1-Phase), ΔV=1.06%",m,14.8,135.0,1998.0,8.9,177.82,AGENT-06 / AGENT-07,
+5.2,AC Electrical,AC Distribution Box (ACDB),"IP65 ACDB (1-Phase 230V), 32A MCB, Type-2 AC SPD & 30mA/100mA RCCB",Nos,1.0,5800.0,5800.0,8.9,516.2,AGENT-06 / AGENT-07,
+6.1,Earthing & Lightning,Chemical Earthing Electrodes,Copper-bonded earth electrode with backfill compound (IS 3043),Sets,3.0,2800.0,8400.0,8.9,747.6,AGENT-06 / AGENT-07,
+6.2,Earthing & Lightning,Earth Pit Chambers & Covers,Heavy-duty inspection chamber,Nos,3.0,850.0,2550.0,8.9,226.95,AGENT-06 / AGENT-07,
+6.3,Earthing & Lightning,GI/Copper Earthing & Equipotential Strip,"25×3mm bonding conductor linking rails, DCDB, ACDB & inverter",m,34.9,120.0,4188.0,8.9,372.73,AGENT-06 / AGENT-07,
+6.4,Earthing & Lightning,Lightning Arrester & Down-Conductor,Conventional / ESE rooftop arrester set,Set,1.0,4500.0,4500.0,8.9,400.5,AGENT-06 / AGENT-07,Recommended conventional/ESE arrester included provisionally; confirm IEC 62305 risk zone.
+7.1,Monitoring & Accessories,UV Conduit Pipes & Fittings,25mm/32mm UV-stabilized rigid PVC conduit,m,69.3,65.0,4504.5,8.9,400.9,AGENT-06 / AGENT-07,
+7.2,Monitoring & Accessories,Perforated Cable Trays,GI perforated roof cable tray with clamps,m,11.6,240.0,2784.0,8.9,247.78,AGENT-06 / AGENT-07,
+7.3,Monitoring & Accessories,Array Junction Boxes / Gland Plates,IP65 weatherproof termination boxes,Nos,2.0,780.0,1560.0,8.9,138.84,AGENT-06 / AGENT-07,
+7.4,Monitoring & Accessories,Monitoring Gateway / Wi-Fi Logger,Inverter generation monitoring & remote alert module,Lot,1.0,2800.0,2800.0,8.9,249.2,AGENT-06 / AGENT-07,
+7.5,Monitoring & Accessories,"Safety Labels, Signage & SLD Plaque",UV engraved DC/AC warning decals & weatherproof SLD board (IEC 62446),Set,1.0,950.0,950.0,8.9,84.55,AGENT-06 / AGENT-07,
+8.1,Civil & Installation,Roof Waterproofing & Penetration Sealing,Elastomeric / chemical sealant restoration around anchors,Points,112.0,140.0,15680.0,8.9,1395.52,AGENT-06 / AGENT-07,Omit if non-penetrating ballast approved.
+8.2,Civil & Installation,Mechanical & Electrical Installation Labour,"Module mounting, DC/AC cabling, earthing & termination labour",Lot,1.0,25750.0,25750.0,8.9,2291.75,AGENT-06 / AGENT-07,
+8.3,Civil & Installation,Testing & Commissioning,Voc/Isc/IR/Earth resistance testing per IEC 62446,Lot,1.0,2200.0,2200.0,8.9,195.8,AGENT-06 / AGENT-07,
+8.4,Civil & Installation,Transportation & Roof Hoisting,Equipment transport & safe manual/crane lifting to roof,Lot,1.0,6075.0,6075.0,8.9,540.68,AGENT-06 / AGENT-07,
+9.1,Net Metering,Bidirectional Meter & DISCOM Coordination,Meter supply/calibration & approval support (BESCOM / HESCOM / MESCOM),Application,1.0,5500.0,5500.0,8.9,489.5,AGENT-06 / AGENT-07,Statutory utility fees & load enhancement excluded.

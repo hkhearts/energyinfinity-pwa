@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200.0 848.0" width="100%" height="100%" style="background:#ffffff">
+  <rect x="0" y="0" width="1200.0" height="848.0" fill="#ffffff"/>
+  <!-- Outer & Inner Engineering Sheet Borders -->
+  <rect x="14" y="14" width="1172.0" height="820.0" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <rect x="22" y="22" width="1156.0" height="804.0" fill="none" stroke="#334155" stroke-width="0.8"/>
+
+  <!-- Main Drawing Area Header Strip -->
+  <rect x="22" y="22" width="1156.0" height="32" fill="#f1f5f9" stroke="#334155" stroke-width="0.8"/>
+  <text x="36" y="42" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#065f46">SOLARIQ ENGINEERING</text>
+  <text x="210" y="42" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">SOLAR ELECTRICAL SINGLE LINE DIAGRAM (SLD)</text>
+  <text x="1164.0" y="42" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#991b1b" font-weight="bold">PRELIMINARY — PE REVIEW REQ.</text>
+
+  <!-- Content -->
+  <rect x="65" y="140.0" width="115" height="46" rx="4" fill="#eff6ff" stroke="#0284c7" stroke-width="2"/>
+<line x1="65" y1="163.0" x2="180" y2="163.0" stroke="#0284c7" stroke-width="1"/>
+<line x1="103" y1="140.0" x2="103" y2="186.0" stroke="#0284c7" stroke-width="1"/>
+<line x1="142" y1="140.0" x2="142" y2="186.0" stroke="#0284c7" stroke-width="1"/>
+<text x="122" y="158.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#0f172a">S1 (5 PV)</text>
+<text x="122" y="176.0" text-anchor="middle" font-size="8.5" fill="#1e293b">2.75 kWp</text>
+<text x="65" y="198.0" font-size="8" fill="#475569">Voc:249.5V | Vmp:209.0V | Isc:13.95A | MPPT-1</text>
+<line x1="180" y1="163.0" x2="305.0" y2="163.0" stroke="#dc2626" stroke-width="2"/>
+<text x="242" y="156.0" text-anchor="middle" font-size="7.5" fill="#991b1b">+/- 4mm² Cu</text>
+<rect x="65" y="232.0" width="115" height="46" rx="4" fill="#eff6ff" stroke="#059669" stroke-width="2"/>
+<line x1="65" y1="255.0" x2="180" y2="255.0" stroke="#059669" stroke-width="1"/>
+<line x1="103" y1="232.0" x2="103" y2="278.0" stroke="#059669" stroke-width="1"/>
+<line x1="142" y1="232.0" x2="142" y2="278.0" stroke="#059669" stroke-width="1"/>
+<text x="122" y="250.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#0f172a">S2 (5 PV)</text>
+<text x="122" y="268.0" text-anchor="middle" font-size="8.5" fill="#1e293b">2.75 kWp</text>
+<text x="65" y="290.0" font-size="8" fill="#475569">Voc:249.5V | Vmp:209.0V | Isc:13.95A | MPPT-2</text>
+<line x1="180" y1="255.0" x2="305.0" y2="255.0" stroke="#dc2626" stroke-width="2"/>
+<text x="242" y="248.0" text-anchor="middle" font-size="7.5" fill="#991b1b">+/- 4mm² Cu</text>
+<line x1="305.0" y1="160.0" x2="305.0" y2="252.0" stroke="#dc2626" stroke-width="2.4"/>
+<rect x="335" y="138.0" width="145" height="136" rx="6" fill="#fef2f2" stroke="#991b1b" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text x="407" y="156.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#991b1b">DCDB (IP65)</text>
+<text x="407" y="178.0" text-anchor="middle" font-size="8.5" fill="#1e293b">DC Isolator</text>
+<text x="407" y="192.0" text-anchor="middle" font-size="8" fill="#475569">600 V DC / 20 A (2-String)</text>
+<rect x="372" y="206.0" width="70" height="22" fill="#ffffff" stroke="#991b1b" stroke-width="1"/>
+<text x="407" y="220.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#991b1b">SPD Type-2</text>
+<text x="407" y="248.0" text-anchor="middle" font-size="8" fill="#475569">gPV Fuses (if &gt;1 str)</text>
+<line x1="305.0" y1="206.0" x2="335" y2="206.0" stroke="#dc2626" stroke-width="2.2"/>
+<line x1="480" y1="206.0" x2="535" y2="206.0" stroke="#dc2626" stroke-width="2.5"/>
+<rect x="535" y="138.0" width="160" height="136" rx="6" fill="#ecfdf5" stroke="#065f46" stroke-width="2.2"/>
+<line x1="535" y1="274.0" x2="695" y2="138.0" stroke="#10b981" stroke-width="1" opacity="0.5"/>
+<text x="615" y="160.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#065f46">SOLAR INVERTER</text>
+<text x="615" y="178.0" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0f172a">5.0 kW AC (1-Phase)</text>
+<text x="615" y="196.0" text-anchor="middle" font-size="8.5" fill="#1e293b">2 MPPT | 90-550 V</text>
+<text x="615" y="214.0" text-anchor="middle" font-size="8.5" fill="#1e293b">DC/AC Ratio: 1.10</text>
+<text x="615" y="232.0" text-anchor="middle" font-size="8" fill="#475569">Max DC: 600 V</text>
+<text x="615" y="250.0" text-anchor="middle" font-size="8" fill="#475569">Eff: 97.8% | Anti-Islanding</text>
+<line x1="695" y1="206.0" x2="755" y2="206.0" stroke="#059669" stroke-width="2.5"/>
+<text x="725" y="196.0" text-anchor="middle" font-size="7.5" fill="#065f46">6mm²</text>
+<text x="725" y="220.0" text-anchor="middle" font-size="7" fill="#475569">ΔV 1.06%</text>
+<rect x="755" y="138.0" width="145" height="136" rx="6" fill="#f0fdf4" stroke="#047857" stroke-width="1.8" stroke-dasharray="5 3"/>
+<text x="827" y="156.0" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#047857">ACDB (IP65)</text>
+<text x="827" y="178.0" text-anchor="middle" font-size="7.5" fill="#1e293b">MCB: 32 A (1-Phase, Curve C)</text>
+<text x="827" y="196.0" text-anchor="middle" font-size="8" fill="#1e293b">RCCB Protection</text>
+<rect x="792" y="210.0" width="70" height="22" fill="#ffffff" stroke="#047857" stroke-width="1"/>
+<text x="827" y="224.0" text-anchor="middle" font-size="8" font-weight="bold" fill="#047857">SPD Type-2</text>
+<text x="827" y="250.0" text-anchor="middle" font-size="8" fill="#475569">230V AC 1-Phase</text>
+<line x1="900" y1="206.0" x2="945" y2="206.0" stroke="#0f172a" stroke-width="2.4"/>
+<circle cx="972" cy="206.0" r="26" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="972" y="203.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#92400e">BI-DIR</text>
+<text x="972" y="215.0" text-anchor="middle" font-size="7.5" fill="#92400e">METER</text>
+<line x1="998" y1="206.0" x2="1045" y2="206.0" stroke="#0f172a" stroke-width="2.4"/>
+<rect x="1045" y="170.0" width="110" height="72" rx="4" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+<text x="1100" y="200.0" text-anchor="middle" font-size="10" font-weight="bold" fill="#0f172a">UTILITY GRID</text>
+<text x="1100" y="216.0" text-anchor="middle" font-size="8" fill="#475569">BESCOM</text>
+<text x="1100" y="230.0" text-anchor="middle" font-size="7.5" fill="#475569">Main LT Panel</text>
+<line x1="120" y1="605.0" x2="900" y2="605.0" stroke="#15803d" stroke-width="2.2" stroke-dasharray="6 3"/>
+<text x="120" y="597.0" font-size="8.5" font-weight="bold" fill="#15803d">EQUIPOTENTIAL EARTHING BUS (IS 3043) — 3 × Chemical Earth Pits</text>
+<line x1="407" y1="274.0" x2="407" y2="605.0" stroke="#15803d" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="397" y1="619.0" x2="417" y2="619.0" stroke="#15803d" stroke-width="2"/>
+<line x1="401" y1="624.0" x2="413" y2="624.0" stroke="#15803d" stroke-width="1.6"/>
+<line x1="404" y1="629.0" x2="410" y2="629.0" stroke="#15803d" stroke-width="1.2"/>
+<line x1="407" y1="605.0" x2="407" y2="619.0" stroke="#15803d" stroke-width="1.4"/>
+<text x="407" y="641.0" text-anchor="middle" font-size="7.5" fill="#15803d">E-DCDB</text>
+<line x1="615" y1="274.0" x2="615" y2="605.0" stroke="#15803d" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="605" y1="619.0" x2="625" y2="619.0" stroke="#15803d" stroke-width="2"/>
+<line x1="609" y1="624.0" x2="621" y2="624.0" stroke="#15803d" stroke-width="1.6"/>
+<line x1="612" y1="629.0" x2="618" y2="629.0" stroke="#15803d" stroke-width="1.2"/>
+<line x1="615" y1="605.0" x2="615" y2="619.0" stroke="#15803d" stroke-width="1.4"/>
+<text x="615" y="641.0" text-anchor="middle" font-size="7.5" fill="#15803d">E-INVERTER</text>
+<line x1="827" y1="274.0" x2="827" y2="605.0" stroke="#15803d" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="817" y1="619.0" x2="837" y2="619.0" stroke="#15803d" stroke-width="2"/>
+<line x1="821" y1="624.0" x2="833" y2="624.0" stroke="#15803d" stroke-width="1.6"/>
+<line x1="824" y1="629.0" x2="830" y2="629.0" stroke="#15803d" stroke-width="1.2"/>
+<line x1="827" y1="605.0" x2="827" y2="619.0" stroke="#15803d" stroke-width="1.4"/>
+<text x="827" y="641.0" text-anchor="middle" font-size="7.5" fill="#15803d">E-ACDB</text>
+<rect x="65" y="650" width="1090" height="58" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="1"/>
+<text x="78" y="668" font-size="9" font-weight="bold" fill="#92400e">ELECTRICAL DESIGN SUMMARY &amp; VERIFICATION STATUS</text>
+<text x="78" y="683" font-size="8.2" fill="#78350f">Total Array: 10 × 550 Wp = 5.50 kWp DC  |  Strings: 2  |  Inverter: 5.0 kW AC  |  DC Route: 102.4 m (4 mm²)  |  AC Route: 14.8 m (6 mm²)</text>
+<text x="78" y="698" font-size="8" fill="#78350f">Inverter Location: Assumed: Ground/Utility Wall near Main DB  |  Datasheets &amp; site fault loop impedance require qualified electrical engineer confirmation before execution.</text>
+
+  <!-- Bottom Legend + Title Block -->
+  <line x1="22" y1="722.0" x2="1178.0" y2="722.0" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="36" y="734.0" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="bold" fill="#475569">LEGEND / NOTES</text>
+  <rect x="36.0" y="738.0" width="14" height="10" fill="#dc2626" stroke="#0f172a" stroke-width="0.8"/><text x="56.0" y="747.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1e293b">DC Solar Cable (+ / -)</text><rect x="251.0" y="738.0" width="14" height="10" fill="#059669" stroke="#0f172a" stroke-width="0.8"/><text x="271.0" y="747.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1e293b">AC Power Feeder</text><rect x="466.0" y="738.0" width="14" height="10" fill="#15803d" stroke="#0f172a" stroke-width="0.8"/><text x="486.0" y="747.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1e293b">Earthing / Bonding Bus</text><rect x="36.0" y="760.0" width="14" height="10" fill="#fef2f2" stroke="#0f172a" stroke-width="0.8"/><text x="56.0" y="769.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1e293b">DCDB Protection Enclosure</text><rect x="251.0" y="760.0" width="14" height="10" fill="#f0fdf4" stroke="#0f172a" stroke-width="0.8"/><text x="271.0" y="769.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1e293b">ACDB Protection Enclosure</text><rect x="466.0" y="760.0" width="14" height="10" fill="#fef3c7" stroke="#0f172a" stroke-width="0.8"/><text x="486.0" y="769.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1e293b">Bidirectional Utility Meter</text>
+  <text x="36" y="804.0" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#475569">
+    All dimensions in metres (m) unless noted. Preliminary engineering output — verify site conditions &amp; obtain qualified PE review before construction.
+  </text>
+
+  <!-- Title Block Box -->
+  <rect x="730.0" y="722.0" width="448" height="104" fill="#f8fafc" stroke="#0f172a" stroke-width="1.2"/>
+  <line x1="730.0" y1="754.0" x2="1178.0" y2="754.0" stroke="#334155" stroke-width="0.8"/>
+  <line x1="730.0" y1="790.0" x2="1178.0" y2="790.0" stroke="#334155" stroke-width="0.8"/>
+  <line x1="950.0" y1="754.0" x2="950.0" y2="826.0" stroke="#334155" stroke-width="0.8"/>
+  <line x1="1080.0" y1="754.0" x2="1080.0" y2="826.0" stroke="#334155" stroke-width="0.8"/>
+
+  <text x="740.0" y="742.0" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">SOLAR ELECTRICAL SINGLE LINE DIAGRAM (SLD)</text>
+  <text x="740.0" y="768.0" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b">PROJECT ID</text>
+  <text x="740.0" y="782.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">SIQ-2026-BESCOM01</text>
+
+  <text x="960.0" y="768.0" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b">DRAWING NO.</text>
+  <text x="960.0" y="782.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#065f46">E-01</text>
+
+  <text x="1090.0" y="768.0" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b">REV</text>
+  <text x="1090.0" y="782.0" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#0f172a">Rev 01</text>
+
+  <text x="740.0" y="803.0" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b">LOCATION / SITE</text>
+  <text x="740.0" y="816.0" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1e293b">THPETROLEUM CORP(LTD) NEAR HAJESTIC BU</text>
+
+  <text x="960.0" y="803.0" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b">SCALE</text>
+  <text x="960.0" y="816.0" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#1e293b">NTS</text>
+
+  <text x="1090.0" y="803.0" font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#64748b">DATE</text>
+  <text x="1090.0" y="816.0" font-family="Helvetica, Arial, sans-serif" font-size="8.5" fill="#1e293b">2026-12-23</text>
+</svg>

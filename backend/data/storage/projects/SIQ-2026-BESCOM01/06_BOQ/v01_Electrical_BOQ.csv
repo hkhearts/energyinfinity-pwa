@@ -1,0 +1,10 @@
+Item Code,Category,Description,Specification,Unit,Quantity,Unit Rate (INR),Total (INR),GST %,GST (INR),Source Agent,Remarks
+4.1,DC Electrical,Solar DC Cable (Red / Black),"4 sq.mm UV-Resistant TUV Copper (PV1-F), ΔV=1.74%",m,102.4,95.0,9728.0,8.9,865.79,AGENT-06 / AGENT-07,Includes 12% slack allowance.
+4.2,DC Electrical,IP68 MC4 Connectors & Y-Branches,1500V DC rated compatible solar connector pairs,Pairs,14.0,240.0,3360.0,8.9,299.04,AGENT-06 / AGENT-07,
+4.3,DC Electrical,DC Distribution Box (DCDB),"IP65 Polycarbonate DCDB (2 in / 2 out), Type-2 DC SPD, 20A gPV Fuses & Isolator",Nos,1.0,5500.0,5500.0,8.9,489.5,AGENT-06 / AGENT-07,
+5.1,AC Electrical,AC Power Cable (Inverter to DB),"6 sq.mm FR/Armored Copper (1-Phase), ΔV=1.06%",m,14.8,135.0,1998.0,8.9,177.82,AGENT-06 / AGENT-07,
+5.2,AC Electrical,AC Distribution Box (ACDB),"IP65 ACDB (1-Phase 230V), 32A MCB, Type-2 AC SPD & 30mA/100mA RCCB",Nos,1.0,5800.0,5800.0,8.9,516.2,AGENT-06 / AGENT-07,
+6.1,Earthing & Lightning,Chemical Earthing Electrodes,Copper-bonded earth electrode with backfill compound (IS 3043),Sets,3.0,2800.0,8400.0,8.9,747.6,AGENT-06 / AGENT-07,
+6.2,Earthing & Lightning,Earth Pit Chambers & Covers,Heavy-duty inspection chamber,Nos,3.0,850.0,2550.0,8.9,226.95,AGENT-06 / AGENT-07,
+6.3,Earthing & Lightning,GI/Copper Earthing & Equipotential Strip,"25×3mm bonding conductor linking rails, DCDB, ACDB & inverter",m,34.9,120.0,4188.0,8.9,372.73,AGENT-06 / AGENT-07,
+6.4,Earthing & Lightning,Lightning Arrester & Down-Conductor,Conventional / ESE rooftop arrester set,Set,1.0,4500.0,4500.0,8.9,400.5,AGENT-06 / AGENT-07,Recommended conventional/ESE arrester included provisionally; confirm IEC 62305 risk zone.
